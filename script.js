@@ -1,0 +1,1 @@
+console.log("Fast Food Website Loaded");
